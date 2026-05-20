@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakerHub - Cửa Hàng Giày Thể Thao</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="lKOogo">
+                    <h1>SneakerHub</h1>
+                </div>
+
+                <nav class="nav-desktop" id="navDesktop">
+                    <a href="#home" class="nav-link active" data-section="home">Trang Chủ</a>
+                    <a href="#products" class="nav-link" data-section="products">Sản Phẩm</a>
+                    <a href="#lab" class="nav-link" data-section="lab">Lab Thực Hành</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Liên Hệ</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="cart-btn" id="cartBtn">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M9 2L7 6H3L6 20H18L21 6H17L15 2H9Z" stroke-width="2"/>
+                        </svg>
+                        <span class="cart-badge" id="cartBadge">0</span>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+                </div>
+            </div>
+
+            <nav class="nav-mobile hidden" id="navMobile">
+                <a href="#home" class="nav-link-mobile active" data-section="home">Trang Chủ</a>
+                <a href="#products" class="nav-link-mobile" data-section="products">Sản Phẩm</a>
+                <a href="#lab" class="nav-link-mobile" data-section="lab">Lab Thực Hành</a>
+                <a href="#contact" class="nav-link-mobile" data-section="contact">Liên Hệ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Bước đi tự tin với<br>
+                        <span class="hero-highlight">Giày Thể Thao Chính Hãng</span>
+                    </h1>
+                    <p class="hero-description">
+                        Khám phá bộ sưu tập giày sneaker cao cấp từ các thương hiệu hàng đầu thế giới.
+                        Chất lượng đảm bảo, giá cả hợp lý.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('products')">Mua ngay →</button>
+                        <button class="btn btn-secondary">Xem bộ sưu tập</button>
+                    </div>
+                </div>
+
+                <div class="hero-features">
+                    <div class="feature-card">
+                        <div class="feature-number">100+</div>
+                        <div class="feature-text">Mẫu giày đa dạng</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-number">24/7</div>
+                        <div class="feature-text">Hỗ trợ khách hàng</div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-number">100%</div>
+                        <div class="feature-text">Hàng chính hãng</div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-number">Free</div>
+                        <div class="feature-text">Vận chuyển toàn quốc</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+                <p class="section-description">Khám phá bộ sưu tập giày sneaker cao cấp từ các thương hiệu hàng đầu</p>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Lab Section -->
+    <section class="lab-section" id="lab">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Lab Thực Hành</h2>
+                <p class="section-description">Hướng dẫn chi tiết về cách chăm sóc, bảo quản và duy trì giày của bạn luôn như mới</p>
+            </div>
+            <div class="lab-grid" id="labGrid"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title">Liên Hệ Với Chúng Tôi</h2>
+                <p class="section-description">Bạn có câu hỏi? Chúng tôi luôn sẵn sàng hỗ trợ 24/7</p>
+                <div class="contact-buttons">
+                    <a href="tel:0123456789" class="btn btn-primary">Gọi ngay: 0123 456 789</a>
+                    <a href="mailto:support@sneakerhub.vn" class="btn btn-secondary">Email: support@sneakerhub.vn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>SneakerHub</h3>
+                    <p>Cửa hàng giày thể thao uy tín hàng đầu Việt Nam.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên kết nhanh</h4>
+                    <ul>
+                        <li><a href="#">Giới thiệu</a></li>
+                        <li><a href="#">Sản phẩm</a></li>
+                        <li><a href="#">Lab Thực Hành</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên hệ</h4>
+                    <p>📍 123 Đường ABC, Quận 1, TP.HCM</p>
+                    <p>📞 0123 456 789</p>
+                    <p>✉️ support@sneakerhub.vn</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SneakerHub. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart -->
+    <div class="cart-overlay hidden" id="cartOverlay"></div>
+    <div class="cart-sidebar hidden" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Giỏ hàng</h2>
+            <button class="cart-close-btn" id="cartCloseBtn">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <p>Giỏ hàng trống</p>
+                <p>Hãy thêm sản phẩm vào giỏ hàng!</p>
+            </div>
+        </div>
+        <div class="cart-footer hidden" id="cartFooter">
+            <div class="cart-total">
+                <span>Tổng cộng:</span>
+                <span id="cartTotalPrice">0 ₫</span>
+            </div>
+            <button class="btn btn-primary btn-full">Thanh toán</button>
+            <button class="btn btn-secondary btn-full" id="continueShopping">Tiếp tục mua hàng</button>
+        </div>
+    </div>
+
+    <!-- Lab Modal -->
+    <div class="lab-modal-overlay hidden" id="labModal" onclick="closeLabModal()">
+        <div class="lab-modal" onclick="event.stopPropagation()">
+            <div class="lab-modal-header">
+                <h2 id="modalTitle"></h2>
+                <button class="lab-modal-close" onclick="closeLabModal()">✕</button>
+            </div>
+            <div class="lab-modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
